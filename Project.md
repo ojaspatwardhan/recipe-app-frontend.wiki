@@ -15,23 +15,21 @@ Any person who wants to try a new recipe or wants to share their recipe with the
 
 ## Solution
 <br />
-The proposed solution is a web application where registered users can browse existing recipes, add their recipes, add recipes to their favorite,leave comments and buy PDF version of cookbooks. Anonymous users can browse existing recipes but they need to be registered to perform other actions such as leave comments, add recipes etc. Chefs are special users whose rating for a particular recipe will give it a higher weightage and they also have their own cooking schools which registered users can enroll in. Advertisers can post ads about various events happening around the city the user resides in. These events need not be necessarily related to cooking. 
+The proposed solution is a web application where registered users can browse existing recipes, add their recipes, enroll in cooking schools to hone their culinary skills under a chef. Anonymous users can browse existing recipes and view existing cooking schools but they need to be registered to perform other actions such as add recipes or enroll in cooking schools etc. Chefs are special users have their own cooking schools which registered users can enroll in. Advertisers can post ads about various events happening around the city the user resides in. These events need not be necessarily related to cooking.
 
 ***
 
 ## Data Source(s)
 <br />
-Sign up/ Login: Facebook or Google, Recipes: BigOven API, Advertising: EventBrite
+Recipes: Spoonacular API, Advertising: EventBrite
 
 ***
 
 ## Domain Objects
 1. Recipes
 2. Advertisements
-3. User comments
-4. Cooking school
-5. Ingredients
-6. Cookbooks
+3. Cooking school
+4. Contact us
 
 ***
 
@@ -44,10 +42,10 @@ Sign up/ Login: Facebook or Google, Recipes: BigOven API, Advertising: EventBrit
 ***
 
 ## Goals each user can achieve
-1. Registered user - Can view, comment, follow other users, enroll in cooking school, purchase cookbooks, create recipes
-2. Anonymous user - Can search for recipes, view recipes, view rating and comments
+1. Registered user - Can view, follow other users, enroll in cooking school, create recipes
+2. Anonymous user - Can search for recipes, view recipes, view cooking schools
 3. Advertiser - Post advertisements
-4. Chef - Rate user's recipes, opens a cooking school, creates cookbooks, creates recipes
+4. Chef - Open a cooking school, creates recipes
 
 ***
 
@@ -56,9 +54,8 @@ Sign up/ Login: Facebook or Google, Recipes: BigOven API, Advertising: EventBrit
 2. Users create recipes
 3. Advertisers post advertisements
 4. Users view advertisements
-5. Users write comments
+5. Chef create cooking schools
 6. Users enroll in cooking schools
-7. Users buy cookbooks
 
 ***
 
