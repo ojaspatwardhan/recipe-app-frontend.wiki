@@ -1,3 +1,32 @@
+QUESTION 1
+
+1. Register/ Log in as chef (bob/bob) and create a cooking school by click on "Cooking Schools" in navbar and then clicking on "Create cooking school button" on the page that opens.
+
+2. Register/ Log in as a user (alice/ alice).
+
+3. Click on "Cooking Schools" link in navbar and enroll in bobs cooking school and log out.
+
+4. Log in as chef (bob/ bob) again and go to cooking schools page. Click on the "View details" button of the cooking school you had created. You will be taken to a new page where you will be able to see a list of enrolled users under "Registered Users".
+
+5. Click on the delete button next to the name of the enrolled user to unenroll the user from the cooking school.
+
+QUESTION 2
+
+1. Go to the websites home page. You should see a search option in the navbar. Enter the name of the dish for which you would like to view the recipe/'s.
+
+2. Click on search. You should be able to see a list of recipe/'s for that dish rendered as cards on the same page.
+
+QUESTION 3
+
+1. Follow the steps for question 2 to search and get results for the recipe/'s of a particular dish.
+
+2. On the cards which are rendered below, click on the recipe who's details you would like to see. You will be taken to a new page where you will see details of the recipe like ingredients, information related to nutrition, preparation instructions for the recipe etc.
+
+QUESTION 4
+
+
+1.
+
 QUESTION 5
 
 1. Register/Login as a chef(bob/bob) and create a cooking school and then logout.
