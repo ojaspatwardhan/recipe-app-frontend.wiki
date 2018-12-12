@@ -24,8 +24,15 @@ QUESTION 3
 
 QUESTION 4
 
+1. Log in/ Register as a user (alice/alice).
 
-1.
+2. On the profile page, click on create recipe button in the navbar if you haven't already created a recipe.
+
+3. After creating the recipe, click on "view created recipes" button on the profile page. You will be redirected to a new page where you will be able to see a list of all the recipes you have created. You can also edit or delete the recipe from here. Clicking on any of these will take you to the details page where you will see the details like preparation instructions, ingredients etc.
+
+4. On the same profile page, there is also a "view enrolled schools" button. After signing in as user (alice/alice), if you have not already enrolled in a cooking school, click on "Cooking Schools" in the navbar. You will be redirected to a new page where you will see a list of cooking schools you can enroll in. Enroll in a cooking school.
+
+5. Click on "Profile" button again in the navbar. You will be redirected to the profile page. Click on "view enrolled schools". In a new popup dialog, you will be able to see a list of schools you have enrolled in.
 
 QUESTION 5
 
