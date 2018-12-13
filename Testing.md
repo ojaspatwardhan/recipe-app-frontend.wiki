@@ -10,17 +10,25 @@
 
 5. Click on the delete button next to the name of the enrolled user to unenroll the user from the cooking school.
 
+
+***
+
+
 # QUESTION 2
 
 1. Go to the websites home page. You should see a search option in the navbar. Enter the name of the dish for which you would like to view the recipe/'s.
 
 2. Click on search. You should be able to see a list of recipe/'s for that dish rendered as cards on the same page.
 
+***
+
 # QUESTION 3
 
 1. Follow the steps for question 2 to search and get results for the recipe/'s of a particular dish.
 
 2. On the cards which are rendered below, click on the recipe who's details you would like to see. You will be taken to a new page where you will see details of the recipe like ingredients, information related to nutrition, preparation instructions for the recipe etc.
+
+***
 
 # QUESTION 4
 
@@ -34,6 +42,8 @@
 
 5. Click on "Profile" button again in the navbar. You will be redirected to the profile page. Click on "view enrolled schools". In a new popup dialog, you will be able to see a list of schools you have enrolled in.
 
+***
+
 # QUESTION 5
 
 1. Register/Login as a chef(bob/bob) and create a cooking school and then logout.
@@ -42,6 +52,8 @@
 
 3. Register/Login as chef(bob/bob) and click on view details of the cooking school alice has enrolled in. He is redirected to a page where he can view the registered user/s for his cooking school. 
 Bob can then unenroll  alice from the cooking school by clicking on the delete button next to alice's name. This represents deleting a enrollment relationship between bob and alice.
+
+***
 
 
 # QUESTION 6
@@ -56,6 +68,8 @@ Bob can then unenroll  alice from the cooking school by clicking on the delete b
 
 5. If you want to delete a recipe, click on the delete button on the desired recipe's card. This will delete that recipe an the change will be reflected immediately.
 
+***
+
 
 # QUESTION 7
 
@@ -65,7 +79,9 @@ Bob can then unenroll  alice from the cooking school by clicking on the delete b
 
 3. Similarly, on the same page there is an option of deleting all the added recipes from the cooking school.
 
-QUESTION 8,9,10 & 11
+***
+
+# QUESTION 8,9,10 & 11
 
 1. When the admin logs in he is redirected to the admin panel page.
 
